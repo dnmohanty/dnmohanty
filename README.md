@@ -62,7 +62,7 @@ Idempotent event pipeline that resolves duplicate company records ("Apex Corp" /
   - [#4192](https://github.com/apache/fory/pull/4192) *(Merged)*: Fixed signed/unsigned comparison hazards in binary serialization (`writer.cc`)
 
 - **[OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)** — Go telemetry collector (1 open PR)
-  - [#54765](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54765) *(Open)*: `[processor/transform` Fix ParseELF quoted token and directive edge cases`
+  - [#54765](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54765) *(Open)*: `[processor/transform] Fix ParseELF quoted token and directive edge cases`
 
 ---
 
