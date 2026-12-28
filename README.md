@@ -1,6 +1,6 @@
 # Durgesh Nandan Mohanty
 
-Backend and systems engineer working in Go, C++, Python, and TypeScript. I build high-throughput telemetry engines, durable storage engines, LLM API gateways, and concurrency-safe data pipelines—verified with benchmarks, chaos tests, and mutation suites.
+Backend and systems engineer working in Go, C++, Python, and TypeScript. I build high-throughput telemetry engines, durable storage engines, LLM API gateways, and concurrency-safe data pipelines verified with benchmarks, chaos tests, and mutation suites.
 
 ## Featured Systems
 
