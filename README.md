@@ -61,7 +61,7 @@ Idempotent event pipeline that resolves duplicate company records ("Apex Corp" /
   - [#4194](https://github.com/apache/fory/pull/4194) *(Merged)*: Fixed a heap memory leak and out-of-bounds access on early-return paths in row decoding (`row.cc`)
   - [#4192](https://github.com/apache/fory/pull/4192) *(Merged)*: Fixed signed/unsigned comparison hazards in binary serialization (`writer.cc`)
 
-- **[OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)** — Go telemetry collector (1 open PR)
+- **[OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)** — Go telemetry collector (1 Merged PR)
   - [#54765](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54765) *(Merged)*: `[processor/transform] Fix ParseELF quoted token and directive edge cases`
 
 ---
